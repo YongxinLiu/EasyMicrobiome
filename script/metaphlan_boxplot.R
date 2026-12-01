@@ -107,7 +107,7 @@ taxonomy = na.omit(taxonomy)
 ## 2.1 按指定组合并
 
 grp = taxonomy[, opts$taxonomy, drop=F]
-abu = taxonomy[,9:dim(taxonomy)[2]]
+abu = taxonomy[,8:dim(taxonomy)[2]]
 merge = cbind(abu, grp)
 # group_by传变量，前面加".dots="
 # mergeTax = merge %>% group_by(.dots=opts$taxonomy) %>% summarise_all(sum)
