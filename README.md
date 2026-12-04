@@ -14,14 +14,14 @@ Project homepage(项目主页): https://github.com/yongxinliu/EasyMicrobiome
 
 The software package will be updated and generated almost every quarter, downloaded and added to the environment variable to make it available.
 
-软件包几乎每个季度会更新生成一次，下载并添加至环境变量至可使用。
+软件包经常更新，建议git clone方便更新，下载并添加至环境变量至可使用。
 
 Multiple ways to download software and databases: just choose one
 
 多种下载软件和数据库的方法：任选其一即可
 
 
-	# Opt 1. git clone官网
+	# Opt 1. git clone官网下载，后期可用git pull随时更新
 	git clone https://github.com/YongxinLiu/EasyMicrobiome
 
 	# Opt 2. Baidu NetDisk 百度网盘 https://pan.baidu.com/s/1Ikd_47HHODOqC3Rcx6eJ6Q?pwd=0315
@@ -192,14 +192,15 @@ Multiple ways to download software and databases: just choose one
 
 If used this script, please cited:
 
-Hao Luo, et al. 2026. EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome. Advanced Science 12: https://doi.org/https://doi.org/10.1002/advs.202512447
+Hao Luo, et al. 2026. 
+EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome. Advanced Science 12: https://doi.org/https://doi.org/10.1002/advs.202512447
 
-Yousuf, et al. 2024. Unveiling microbial communities with EasyAmplicon: 
-A user-centric guide to perform amplicon sequencing data analysis. 
+Yousuf, et al. 2024. 
+Unveiling microbial communities with EasyAmplicon: A user-centric guide to perform amplicon sequencing data analysis. 
 iMetaOmics 1: e42. https://doi.org/10.1002/imo2.42
 
 Yong-Xin Liu, Lei Chen, Tengfei Ma, et al. 2023. 
 EasyAmplicon: An easy-to-use, open-source, reproducible, and community-based pipeline for amplicon data analysis in microbiome research. 
 iMeta 2: e83. https://doi.org/10.1002/imt2.83
 
-Copyright 2016-2027 Yong-Xin Liu <liuyongxin@caas.cn>, Tong Chen <chent@nrc.ac.cn>, Tao Wen <taowen@njau.edu.cn>
+Copyright 2016-2027 Yong-Xin Liu <liuyongxin@caas.cn>, Tong Chen <chent@nrc.ac.cn>, Defeng Bai <baidefeng@caas.cn>, Tao Wen <taowen@njau.edu.cn>
