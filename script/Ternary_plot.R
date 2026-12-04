@@ -1,5 +1,16 @@
 #!/usr/bin/env Rscript
 
+## 判断 ggtern 是否已安装；未安装则从 CRAN 安装
+if (!requireNamespace("ggtern", quietly = TRUE)) {
+  install.packages(
+    "ggtern",
+    repos = "https://cloud.r-project.org"
+  )
+}
+
+# 安装完成后加载
+library(ggtern)
+
 # 加载必要的库
 suppressPackageStartupMessages({
   library(optparse)

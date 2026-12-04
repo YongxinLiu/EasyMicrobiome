@@ -18,12 +18,17 @@ install_if_missing <- function(pkg) {
   }
 }
 
-install_if_missing("DESeq2")
+#install_if_missing("DESeq2")
 install_if_missing("optparse")
 install_if_missing("ggplot2")
 install_if_missing("dplyr")
 install_if_missing("tidyr")
 install_if_missing("scales")
+
+if (!require("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+
+BiocManager::install("DESeq2")
 
 library(DESeq2)
 library(optparse)
