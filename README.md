@@ -4,9 +4,9 @@ Software, scripts and database annotation for EasyAmplicon and EasyMetagenome
 
 易扩增子、易宏基因组等分析流程依赖常用软件、脚本文件和数据库注释文件等。
 
-Version(版本)：EasyMicrobiome v1.26
+Version(版本)：EasyMicrobiome v1.27
 
-Update(更新时间)：2026/11/18
+Update(更新时间)：2026/12/4
 
 Project homepage(项目主页): https://github.com/yongxinliu/EasyMicrobiome
 
@@ -24,7 +24,7 @@ Multiple ways to download software and databases: just choose one
 	# Opt 1. git clone官网
 	git clone https://github.com/YongxinLiu/EasyMicrobiome
 
-  # Opt 2. Baidu NetDisk 百度网盘 https://pan.baidu.com/s/1Ikd_47HHODOqC3Rcx6eJ6Q?pwd=0315
+	# Opt 2. Baidu NetDisk 百度网盘 https://pan.baidu.com/s/1Ikd_47HHODOqC3Rcx6eJ6Q?pwd=0315
 
 	# Opt 3. 官网下载 或 备选微生物所下载站 http://nmdc.cn/datadownload 
 	wget -c ftp://download.nmdc.cn/tools/soft/EasyMicrobiome-master.zip
@@ -53,7 +53,8 @@ Multiple ways to download software and databases: just choose one
 
 流程的绘图部分，依赖的R包较多，推荐在Windows系统是使用(安装R包更方便)，同时提供了4百个包的合集下载，节省安装时间
 
-- R语言4.3环境和R包：R语言主页 http://www.r-project.org ，Windows版包合集 ftp://download.nmdc.cn/tools/win/4.3.zip
+- R语言主页 http://www.r-project.org 
+- Windows/Mac版R包合集：详见[百度网盘 soft/win or mac](https://pan.baidu.com/s/1Ikd_47HHODOqC3Rcx6eJ6Q?pwd=0315)
 
 
 ## 更新日志 Change log
@@ -191,7 +192,7 @@ Multiple ways to download software and databases: just choose one
 
 If used this script, please cited:
 
-Hao Luo, et al. 2025. EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome. Advanced Science 12: https://doi.org/https://doi.org/10.1002/advs.202512447
+Hao Luo, et al. 2026. EasyAmplicon 2: Expanding PacBio and Nanopore Long Amplicon Sequencing Analysis Pipeline for Microbiome. Advanced Science 12: https://doi.org/https://doi.org/10.1002/advs.202512447
 
 Yousuf, et al. 2024. Unveiling microbial communities with EasyAmplicon: 
 A user-centric guide to perform amplicon sequencing data analysis. 
@@ -201,4 +202,4 @@ Yong-Xin Liu, Lei Chen, Tengfei Ma, et al. 2023.
 EasyAmplicon: An easy-to-use, open-source, reproducible, and community-based pipeline for amplicon data analysis in microbiome research. 
 iMeta 2: e83. https://doi.org/10.1002/imt2.83
 
-Copyright 2016-2025 Yong-Xin Liu <liuyongxin@caas.cn>, Tao Wen <taowen@njau.edu.cn>, Tong Chen <chent@nrc.ac.cn>
+Copyright 2016-2027 Yong-Xin Liu <liuyongxin@caas.cn>, Tong Chen <chent@nrc.ac.cn>, Tao Wen <taowen@njau.edu.cn>
