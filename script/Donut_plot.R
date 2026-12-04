@@ -19,6 +19,19 @@ ensure_package("tibble")
 ensure_package("ggrepel")
 ensure_package("scales")
 ensure_package("RColorBrewer")
+ensure_package("ggradar")
+
+if (!requireNamespace("ggradar", quietly = TRUE)) {
+  if (!requireNamespace("devtools", quietly = TRUE)) {
+    install.packages("devtools")
+  }
+  devtools::install_github(
+    "ricardo-bion/ggradar",
+    dependencies = TRUE
+  )
+}
+
+library(ggradar)
 
 # ---- Command Line Options ----
 option_list <- list(
