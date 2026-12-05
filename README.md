@@ -74,7 +74,7 @@ Multiple ways to download software and databases: just choose one
 
 ### v2.2 2026/12/5 update
 - update FAPROTAX 1.2.10 to 1.2.12
-
+- Debug Bugbase otu.contribution*.r show_guide to show.legend to run in R 4.6
 
 ## 软件清单
 

@@ -168,7 +168,7 @@
 		taxa_plot <- NULL
 		taxa_plot <- ggplot(group_collapsed_otus, aes_string(x = "this_column", 
 													y = "Count", fill="Taxa")) + 
-			geom_bar(stat="identity", show_guide=FALSE) + 
+			geom_bar(stat="identity", show.legend=FALSE) + 
 			labs(y = xlabel, x = "") +
 			theme_classic() +
 			theme(axis.line.x = element_line(colour = 'black', size=0.5, 

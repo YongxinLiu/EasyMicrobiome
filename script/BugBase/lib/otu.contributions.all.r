@@ -133,7 +133,7 @@
 		taxa_plot <- NULL
 		taxa_plot <- ggplot(taxa_collapsed, aes_string(x="SampleID",
 			y="Count", fill="Taxa")) + 
-			geom_bar(stat="identity", show_guide=F) + 
+			geom_bar(stat="identity", show.legend=F) + 
 			labs(y = xlabel, x = "") +
 			theme_classic() +
 			theme(axis.text.x=element_blank(), axis.line.x = 
