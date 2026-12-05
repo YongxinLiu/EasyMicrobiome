@@ -72,14 +72,18 @@ samples <- metadata$SampleID
 
 # Define input file paths
 # 定义输入文件路径
-# Assuming files are named as SampleID.fastq.gz or SampleID.fastq
-# 假设文件名为 SampleID.fastq.gz 或 SampleID.fastq
-fastq_files <- file.path(path, paste0(samples, ".fastq.gz"))
-if (!all(file.exists(fastq_files))) {
-    fastq_files <- file.path(path, paste0(samples, ".fastq"))
-    if (!all(file.exists(fastq_files))) {
-        stop("Could not find all FASTQ files for the samples listed in metadata. (未能找到元数据中列出的所有样本的FASTQ文件)")
+# SampleID.fq / .fq.gz（课程解压后的文件名），也兼容 .fastq / .fastq.gz
+exts <- c(".fq.gz", ".fq", ".fastq.gz", ".fastq")
+fastq_files <- NULL
+for (ext in exts) {
+    candidate <- file.path(path, paste0(samples, ext))
+    if (all(file.exists(candidate))) {
+        fastq_files <- candidate
+        break
     }
+}
+if (is.null(fastq_files)) {
+    stop("Could not find all FASTQ files for the samples listed in metadata. (未能找到元数据中列出的所有样本的FASTQ文件)")
 }
 names(fastq_files) <- samples
 
