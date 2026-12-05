@@ -72,6 +72,9 @@ Multiple ways to download software and databases: just choose one
 - Add compare_MaAsLin3.R for comparing
 - update bracken_integration.sh to fix bugs in specie names
 
+### v2.2 2026/12/5 update
+- update FAPROTAX 1.2.10 to 1.2.12
+
 
 ## 软件清单
 
